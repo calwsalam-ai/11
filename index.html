@@ -1,0 +1,425 @@
+<html>
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16460700608"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-16460700608');
+</script>
+	<title>Tik Tok</title>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	<link href="css/tailwind.min.css" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+	<link href="css/style.css" rel="stylesheet">
+
+	<script src="js/jquery-3.6.0.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+	<script src="js/typed.js"></script>
+	<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.0/TweenMax.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.0/gsap.min.js"></script>
+	<!-- <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/CustomEase3.min.js"></script> -->
+	<script src="js/main.js"></script>
+</head>
+<body>
+	<div id="particles-js"></div>
+	<div class="tiktok-live-wrapper">
+		<div class="container">
+			<div class="tiktok-coin-live">
+				<div class="row text-center">
+					<div class="col-lg-7 col-md-7 col-8">
+						<div class="user-live">
+							<div id="UserchatContainerChatContent">
+								<div id="UserlivechatChatContent"></div>
+							</div>
+
+							<div class="live-btn">
+								<p> Live </p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-lg-5 col-md-5 col-4">
+						<div class="user-name">
+							<i class="fa fa-user-circle user1"></i>
+							<i class="fa fa-user-circle user2"></i>
+							<i class="far fa-times-circle clock"></i>
+						</div>
+					</div>
+
+					<div class="col-lg-12 col-md-12">
+						<div class="coin-tiktok-content">
+							<div class="S1 CPATH">
+								<div class="tiktok-title">
+									<h1>عملات تيك توك</h1>
+									<div class="line"></div>
+								</div>
+
+								<div class="tiktok-online">
+									<div class="tiktok-title-text">
+										<h2>•أشحن حسابك ألان مجانا•</h2> 
+									</div>
+
+									<div class="step-first">
+										<div class="bg-black CPATH">
+											<h3> نظام الشحن : </h3>
+											<h2> يعمل </h2>
+										</div>
+
+										<div class="bg-black CPATH">
+											<h3> اخر تحديث : </h3>
+											<h2 id="LU"></h2>
+										</div>
+
+										<div class="bg-black CPATH">
+											<h3> المستخدمين الان : </h3>
+											<h2 id="UO"></h2>
+										</div>
+									</div>
+								</div>
+
+
+								<div class="btn-demo">
+									<button class="button s1_btn" onclick="S1();"><span> أشحن الان </span></button>
+								</div>
+							</div>
+
+							<div class="S2 CPATH">
+								<div class="tiktok-title m-0">
+									<div class="line"></div>
+								</div>
+
+								<div class="tiktok-online">
+									<div class="step-1-box">
+										<div class="tiktok-title-text">
+											<h2> اسم المستخدم</h2> 
+										</div>
+										<input type="text"  id="USER" placeholder="يوزر حسابك...">
+									</div>
+
+									<div class="step-2-box">
+										<div class="tiktok-title-text">
+											<h2> نوع هاتفك</h2> 
+										</div>
+
+										<div class="freefire-icon" >
+											<input type="hidden" value="" id="platform-select">
+											<div class="PL Android">
+												<input type="checkbox" class="platform" id="myCheckbox1">
+												<label for="myCheckbox1"><img src="img/android.png" class="platform" data-attr="Android" onclick="PLATFORM('Android');"></label>
+
+											</div>
+											<div class="PL iOS">
+												<input type="checkbox" class="platform" id="myCheckbox2">
+												<label for="myCheckbox2"><img src="img/ios.png"  class="platform" data-attr="Ios"  onclick="PLATFORM('iOS');"></label>
+											</div>
+										</div>
+									</div>
+								</div>
+
+
+								<div class="btn-demo">
+									<button class="button s1_btn" onclick="S2();"><span> أضغط هنا </span></button>
+								</div>
+							</div>
+
+							<div class="S3">
+								<div class="tiktok-title m-0">
+									<div class="line"></div>
+								</div>
+								<div class="tiktok-online">
+									<div class="tiktok-title-text">
+										<h2><span> <img src="img/logo.png"> </span> اختر عدد العملات</h2> 
+									</div>
+
+
+									<div class="qty-container"> 
+										<button class="qty-btn-minus btn-light" type="button"><i class="fa fa-minus"></i></button>
+										<input name="qty" value="5000" class="input-qty" id="Coins">
+										<button class="qty-btn-plus btn-light" type="button"><i class="fa fa-plus"></i></button>
+									</div>
+								</div>
+								<div class="btn-demo">
+									<button class="button s1_btn" onclick="S3();"><span> بدء الشحن </span></button>
+								</div>
+							</div>
+
+							<div class="S4">
+								<div class="tiktok-title m-0">
+									<h1> Step : 4 </h1>
+									<div class="line"> </div>
+								</div>
+
+								<div class="tiktok-online">
+									<div class="XD">
+										<h3 class="TYPED-F"></h3>
+									</div>
+
+									<h1 class="progresbar S5">Progress:<span id="PC-F" class="ml-1"> 0%</span></h1>
+
+									<div class="S4 S5 PROGRESS-FINISH CPATH">
+										<div class="flex h-12  bg-black bg-opacity-75 CPATH">
+											<div class="duration-1000 bg-yellow-400" id="PBAR-F"></div>
+										</div>
+									</div>
+								</div>
+
+								<div class="btn-demo" id="s6">
+									<a href="https://ucfree.net/b5aa70c">
+										<button class="button s1_btn" onclick="call_locker();"><span>  تحقق الأن </span></button> 
+										<div itemprop="video" itemscope itemtype="http://schema.org/VideoObject">
+
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-lg-8 col-md-8 col-8">
+						<div id="livechatContainerChatContent">
+							<div id="livechatChatContent"></div>
+						</div>
+
+						<div class="comment">
+							<p> تقييم الموقع </p>
+						</div>
+					</div>
+
+					<div class="col-lg-4 col-md-4 col-4">
+						<section class="heart">
+							<div class="heart-wrapper">
+								<div class="heart-list">
+									<div class="heart-scroll-card">
+										<h4 class="title9 title"> <i class="fa fa-heart"></i> </h4>
+									</div>
+
+									<div class="heart-scroll-card">
+										<h4 class="title7 title"> <i class="fa fa-heart"></i> </h4>
+									</div>
+
+									<div class="heart-scroll-card">
+										<h4 class="title6 title"> <i class="fa fa-heart"></i> </h4>
+									</div>
+
+									<div class="heart-scroll-card">
+										<h4 class="title4 title"> <i class="fa fa-heart"></i> </h4>
+									</div>
+
+									<div class="heart-scroll-card">
+										<h4 class="title3 title"> <i class="fa fa-heart"></i> </h4>
+									</div>
+
+									<div class="heart-scroll-card">
+										<h4 class="title2 title"> <i class="fa fa-heart"></i> </h4>
+									</div>
+								</div>
+							</div>   
+							<div class="scroll">
+								<i class="fa fa-heart"></i> 
+							</div>                     
+						</section>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script>
+		var buttonPlus  = $(".qty-btn-plus");
+		var buttonMinus = $(".qty-btn-minus");
+
+		var incrementPlus = buttonPlus.click(function() {
+			var $n = $(this)
+			.parent(".qty-container")
+			.find(".input-qty");
+			$n.val(Number($n.val())+1000);
+		});
+
+		var incrementMinus = buttonMinus.click(function() {
+			var $n = $(this)
+			.parent(".qty-container")
+			.find(".input-qty");
+			var amount = Number($n.val());
+			if (amount > 0) {
+				$n.val(amount-1000);
+			}
+		});
+
+
+		jQuery(($) => {
+			let $wrapper = $('.heart-wrapper')
+			let $list = $wrapper.find('.heart-list')
+			let $clonedList = $list.clone()
+			let cardLength = 0
+			let listHeight = 4
+
+			$list.find('.heart-scroll-card').each((_, el) => {
+				cardLength++
+				listHeight += ['height', 'margin-top', 'margin-bottom']
+				.map((key) =>
+					parseInt(window.getComputedStyle(el).getPropertyValue(key), 10)
+					)
+				.reduce((prev, cur) => prev + cur)
+			})
+
+			$list.add($clonedList).css({
+				height: listHeight + 'px'
+			})
+
+			$clonedList.addClass('cloned').appendTo($wrapper)
+			let infinite = new TimelineMax({ repeat: -1, paused: true })
+			let time = cardLength * 3
+			function zoomMiddle(list) {
+				const tl = gsap.timeline({repeat: -1});
+				tl
+				.to(".heart-scroll-card", {
+					scale: 1.4,
+					ease: CustomEase.create(
+						"custom",
+						"M0,0 C0,0.45 0.2,1 0.362,1 0.43,1 0.552,1 0.632,1 0.836,1 1,0.436 1,0"
+						), 
+					stagger: {
+						amount: time * 2, 
+					}
+				})
+				return tl;
+			}
+			infinite
+			.fromTo(
+				$list,
+				time,
+				{ y: 0 },
+				{ y: '-' + listHeight, ease: Linear.easeNone },
+				0
+				)
+			.fromTo(
+				$clonedList,
+				time,
+				{ y: listHeight },
+				{ y: 0, ease: Linear.easeNone },
+				0
+				)
+			.add(zoomMiddle, 0)
+			.play()
+		})
+
+		jQuery(($) => {
+			let $wrapper = $('.userlive-wrapper')
+			let $list = $wrapper.find('.userlive-list')
+			let $clonedList = $list.clone()
+			let cardLength = 0
+			let listHeight = 4
+
+			$list.find('.userlive-card').each((_, el) => {
+				cardLength++
+				listHeight += ['height', 'margin-top', 'margin-bottom']
+				.map((key) =>
+					parseInt(window.getComputedStyle(el).getPropertyValue(key), 10)
+					)
+				.reduce((prev, cur) => prev + cur)
+			})
+
+			$list.add($clonedList).css({
+				height: listHeight + 'px'
+			})
+
+			$clonedList.addClass('cloned').appendTo($wrapper)
+			let infinite = new TimelineMax({ repeat: -1, paused: true })
+			let time = cardLength * 3
+			function zoomMiddle(list) {
+				const tl = gsap.timeline({repeat: -1});
+				tl
+				.to(".userlive-card", {
+					scale: 1.4,
+					ease: CustomEase.create(
+						"custom",
+						"M0,0 C0,0.45 0.2,1 0.362,1 0.43,1 0.552,1 0.632,1 0.836,1 1,0.436 1,0"
+						), 
+					stagger: {
+						amount: time * 2, 
+					}
+				})
+				return tl;
+			}
+			infinite
+			.fromTo(
+				$list,
+				time,
+				{ y: 0 },
+				{ y: '-' + listHeight, ease: Linear.easeNone },
+				0
+				)
+			.fromTo(
+				$clonedList,
+				time,
+				{ y: listHeight },
+				{ y: 0, ease: Linear.easeNone },
+				0
+				)
+			.add(zoomMiddle, 0)
+			.play()
+			/*$wrapper
+			.on('mouseenter', () => infinite.pause())
+			.on('mouseleave', () => infinite.play())*/
+		})
+
+
+		var dd;
+		var ddnum2 = 334;
+		var LiveChatReplied = false;
+		var LiveChatDate = new Date();
+		var LiveChatUserName = '';
+		var LiveChatUserNames = ["المشاهدين", "المشاهدين", "المشاهدين", "المشاهدين" , "المشاهدين", "المشاهدين", "المشاهدين"];
+		var LiveChatContent = ["2h", "3K", "1K", "5K", "7K", "4K", "3K"];
+
+
+		$(document).ready(function() {
+			LiveChatStart();
+			ChatAddEn(LiveChatUserNames[Random(0, LiveChatUserNames['length'] - 1)], LiveChatContent[rng(0, LiveChatContent['length'] - 1)]);
+		});
+
+
+		function rng(min, max) {
+			return Math.floor(Math.random() * (max - min + 1) + min);
+		}
+
+
+		function Random(_0xaa63x2, _0xaa63x3) {
+			return Math['floor'](Math['random']() * (_0xaa63x3 - _0xaa63x2) + _0xaa63x2);
+		};
+
+		function ChatAddEn(_0xaa63x5, _0xaa63x6) {
+			$('<i class="fa fa-user-circle user-icon-circle"></i>' 
+				+ '<div class=\"livechatChatEntry\"><span class=\"livechatEntryUserName\">' 
+				+ _0xaa63x5 + ' </span><span class=\"livechatEntryContent\">' 
+				+ '<i class="fa fa-eye"></i>' 
+				+ _0xaa63x6 + '</span></div>')['appendTo']('#UserlivechatChatContent')['hide'](0)['fadeIn'](250);
+			$('#UserlivechatChatContent')['scrollTop']($('#UserlivechatChatContent')[0]['scrollHeight']);
+		};
+
+		function ChatLog(_0xaa63x6) {
+			$('<div class=\"livechatChatEntry\"><span class=\"ChatNotification\">' + _0xaa63x6 + '</span></div>')['appendTo']('#UserlivechatChatContent')['hide'](0)['fadeIn'](250);
+			$('#UserlivechatChatContent')['scrollTop']($('#UserlivechatChatContent')[0]['scrollHeight']);
+		};
+
+		function LiveChatStart() {
+			var _0xaa63x8 = function() {
+				setTimeout(function() {
+					var _0xaa63x9 = LiveChatUserNames[Random(0, LiveChatUserNames['length'] - 1)];
+					var _0xaa63xa = LiveChatContent[Random(0, LiveChatContent['length'] - 1)];
+					ChatAddEn(_0xaa63x9, _0xaa63xa);
+					_0xaa63x8();
+				}, Random(1000, 7000));
+			};
+			_0xaa63x8();
+		};
+	</script>
+</body>
+</html>
